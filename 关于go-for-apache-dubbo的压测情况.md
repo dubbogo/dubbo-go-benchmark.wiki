@@ -64,6 +64,6 @@
 ||||
 
 * 失败请求发生的错误
-    * wsarecv: An existing connection was forcibly closed by the remote host.
-    * i/o timeout
+    * 客户端 wsarecv: An existing connection was forcibly closed by the remote host.
+    * 客户端 i/o timeout
     * 服务端有EOF错误，发生于http.ReadRequest
